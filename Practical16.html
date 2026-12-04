@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Pseudo-elements */
+        h1::before {
+            content: "* ";
+        }
+
+        h1::after {
+            content: " *";
+        }
+
+        h2::before {
+            content: "=> ";
+            color: red;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: darkgreen;
+        }
+
+        p::first-line {
+            font-weight: bold;
+        }
+
+        .note::before {
+            content: "Note: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        .note::after {
+            content: " (Important)";
+            color: gray;
+        }
+
+        .price::before {
+            content: "Rs. ";
+        }
+
+        /* Pseudo-classes */
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        li:last-child {
+            color: green;
+        }
+
+        li:nth-child(even) {
+            background-color: lightgray;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Web Page</h1>
+
+    <h2>About Pseudo Elements</h2>
+    <p>This paragraph shows how the first letter and first line can be changed using CSS. Pseudo elements make the page look better without extra HTML.</p>
+
+    <p class="note">Always practice CSS regularly</p>
+
+    <h2>Fruit List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+        <li>Orange</li>
+        <li>Grapes</li>
+    </ul>
+
+    <h2>Price</h2>
+    <p class="price">500</p>
+
+    <h2>Links</h2>
+    <a href="#">Home</a> |
+    <a href="#">About</a> |
+    <a href="#">Contact</a>
+
+    <h2>Form</h2>
+    <input type="text" placeholder="Enter your name">
+    <button>Submit</button>
+
+</body>
+</html>

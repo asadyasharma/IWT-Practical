@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 3vh 0;
+        }
+
+        header h1 {
+            font-size: 5vw;
+            margin: 0;
+        }
+
+        nav {
+            background-color: black;
+            text-align: center;
+            padding: 1em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1em;
+            font-size: 1.2em;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .news {
+            background-color: white;
+            border: 1px solid gray;
+            padding: 1em;
+            margin: 1em 0;
+            float: left;
+            width: 30%;
+            margin-right: 3%;
+        }
+
+        .news h2 {
+            font-size: 1.5em;
+        }
+
+        .news p {
+            font-size: 1em;
+        }
+
+        footer {
+            clear: both;
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh 0;
+        }
+
+        /* Tablet */
+        @media (max-width: 900px) {
+            header h1 {
+                font-size: 7vw;
+            }
+
+            .news {
+                width: 45%;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 9vw;
+            }
+
+            nav a {
+                display: block;
+                margin: 0.5em 0;
+            }
+
+            .news {
+                width: 100%;
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">India</a>
+        <a href="#">World</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+        <div class="news">
+            <h2>Top Story</h2>
+            <p>This is the main news of the day. It will be updated soon.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>The local team won the match by 20 runs yesterday.</p>
+        </div>
+
+        <div class="news">
+            <h2>Technology</h2>
+            <p>A new smartphone has been launched in the market.</p>
+        </div>
+
+        <div class="news">
+            <h2>Business</h2>
+            <p>The stock market closed higher on Friday.</p>
+        </div>
+
+        <div class="news">
+            <h2>Education</h2>
+            <p>The university has announced the exam dates.</p>
+        </div>
+
+        <div class="news">
+            <h2>Weather</h2>
+            <p>It will be sunny with light wind today.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Copyright 2026 Daily News</p>
+    </footer>
+
+</body>
+</html>

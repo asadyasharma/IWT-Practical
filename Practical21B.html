@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        video {
+            width: 100%;
+            max-width: 800px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>College Annual Fest</h1>
+    <div class="gallery">
+        <img src="https://www.tezu.ernet.in/album/slides/Spring%20Festival%20at%20TU.JPG" alt="Dance event" width="400" height="300">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkSVImEecGlQfwxPLMx7kyw6wJlkCwnCgozIGS4q4V6Q&s=10" alt="Music event" width="400" height="300" loading="lazy">
+        <img src="https://images.pexels.com/photos/34381223/pexels-photo-34381223/free-photo-of-vibrant-night-party-with-confetti-celebration.jpeg?cs=tinysrgb&dpr=1&w=500" alt="Sports event" width="400" height="300" loading="lazy">
+    </div>
+    <video controls preload="none">
+        <source src="event.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</body>
+
+</html>

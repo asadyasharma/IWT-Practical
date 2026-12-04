@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal - Validation</title>
+</head>
+<body>
+
+    <h1>Student Registration Portal</h1>
+    <p>Fields marked with * are required.</p>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <p>
+                <label for="fullname">Full Name *:</label>
+                <input type="text" id="fullname" name="fullname"
+                       pattern="[A-Za-z ]{3,40}"
+                       minlength="3" maxlength="40"
+                       title="Only letters and spaces, 3 to 40 characters"
+                       placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email">Email *:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@gmail.com" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number *:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[6-9][0-9]{9}"
+                       maxlength="10"
+                       title="Enter a 10-digit mobile number starting with 6, 7, 8 or 9"
+                       placeholder="10-digit number" required>
+            </p>
+
+            <p>
+                <label for="dob">Date of Birth *:</label>
+                <input type="date" id="dob" name="dob"
+                       min="2000-01-01" max="2010-12-31" required>
+            </p>
+
+            <p>
+                <label for="age">Age *:</label>
+                <input type="number" id="age" name="age"
+                       min="16" max="30" step="1" required>
+            </p>
+
+            <p>
+                Gender *:
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Course Details</legend>
+
+            <p>
+                <label for="rollno">Roll Number *:</label>
+                <input type="text" id="rollno" name="rollno"
+                       pattern="[0-9]{4}[A-Z]{3}[0-9]{3}"
+                       title="Format: 4 digits, 3 capital letters, 3 digits (e.g. 2026CSE101)"
+                       placeholder="2026CSE101" required>
+            </p>
+
+            <p>
+                <label for="course">Select Course *:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Choose a course --</option>
+                    <option value="btech-cse">B.Tech Computer Science</option>
+                    <option value="bca">BCA</option>
+                    <option value="bba">BBA</option>
+                    <option value="bcom">B.Com</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="marks">12th Percentage *:</label>
+                <input type="number" id="marks" name="marks"
+                       min="45" max="100" step="0.01" required>
+            </p>
+
+            <p>
+                Interests:<br>
+                <input type="checkbox" id="coding" name="interest" value="coding">
+                <label for="coding">Coding</label>
+                <input type="checkbox" id="sports" name="interest" value="sports">
+                <label for="sports">Sports</label>
+                <input type="checkbox" id="music" name="interest" value="music">
+                <label for="music">Music</label>
+                <input type="checkbox" id="reading" name="interest" value="reading">
+                <label for="reading">Reading</label>
+            </p>
+
+            <p>
+                <label for="address">Address *:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40"
+                          minlength="10" maxlength="200"
+                          placeholder="Enter your full address (10 to 200 characters)" required></textarea>
+            </p>
+
+            <p>
+                <label for="website">Portfolio / LinkedIn (optional):</label>
+                <input type="url" id="website" name="website"
+                       placeholder="https://www.example.com">
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Account Details</legend>
+
+            <p>
+                <label for="username">Username *:</label>
+                <input type="text" id="username" name="username"
+                       pattern="[A-Za-z][A-Za-z0-9_]{5,14}"
+                       minlength="6" maxlength="15"
+                       title="6 to 15 characters, must start with a letter, only letters, digits and underscore"
+                       required>
+            </p>
+
+            <p>
+                <label for="password">Password *:</label>
+                <input type="password" id="password" name="password"
+                       pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                       minlength="8"
+                       title="At least 8 characters with one uppercase letter, one lowercase letter and one digit"
+                       required>
+            </p>
+        </fieldset>
+
+        <p>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I confirm that the above information is correct *</label>
+        </p>
+
+        <p>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+        </p>
+
+    </form>
+
+</body>
+</html>

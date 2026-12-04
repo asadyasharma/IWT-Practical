@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Demonstration</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    /* Element selector */
+    h2 {
+      color: darkgreen;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: yellow;
+      color: #000000;
+      padding: 10px;
+    }
+
+    /* ID selector */
+    #note {
+      color: rgb(200, 0, 0);
+      font-style: italic;
+      font-size: 1.2em;
+    }
+
+    /* Group selector */
+    h3, h4 {
+      color: purple;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Inline CSS -->
+  <h1 style="color: blue; text-align: center; font-family: Arial;">
+    CSS Types Demonstration
+  </h1>
+
+  <h2>Internal CSS: Element Selector</h2>
+
+  <p class="highlight">
+    This paragraph uses a class selector (internal CSS).
+  </p>
+
+  <p id="note">
+    This paragraph uses an ID selector (internal CSS).
+  </p>
+
+  <h3>Group Selector Heading 3</h3>
+  <h4>Group Selector Heading 4</h4>
+
+  <h2 class="external">External CSS: Class Selector</h2>
+
+  <p class="text-style">
+    This paragraph is styled using external CSS with different
+    units, typography and text styling.
+  </p>
+
+  <p style="color: hsl(200, 80%, 40%); font-size: 20px; letter-spacing: 2px;">
+    This paragraph uses inline CSS with an HSL color.
+  </p>
+
+  <div class="box">
+    Box styled using external CSS (units: px, %, em, rem).
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Profile</title>
+<style>
+    /* Inheritance: font and color set on body are inherited by all children */
+    body {
+        font-family: Arial, sans-serif;
+        color: #333333;
+        background-color: #f4f4f4;
+    }
+
+    /* 1. Element selector */
+    h1 {
+        text-align: center;
+        color: darkblue;
+    }
+
+    p {
+        line-height: 1.5;
+    }
+
+    /* 2. Class selector */
+    .info {
+        background-color: white;
+        padding: 10px;
+        margin: 10px;
+        border: 1px solid gray;
+    }
+
+    .highlight {
+        color: green;
+        font-weight: bold;
+    }
+
+    /* 3. ID selector */
+    #student-name {
+        color: red;
+        font-size: 24px;
+    }
+
+    /* 4. Attribute selector */
+    input[type="text"] {
+        border: 2px solid blue;
+        padding: 5px;
+    }
+
+    a[href^="https"] {
+        color: purple;
+    }
+
+    /* 5. Combined selectors */
+    /* Descendant selector */
+    .info p {
+        font-style: italic;
+    }
+
+    /* Child selector */
+    div > h2 {
+        color: orange;
+    }
+
+    /* Grouping selector */
+    h2, h3 {
+        text-decoration: underline;
+    }
+
+    /* Element + class combined */
+    p.highlight {
+        background-color: yellow;
+    }
+
+    /* Specificity demo:
+       element (1) < class (10) < ID (100) < inline (1000) */
+    p {
+        color: black;           /* specificity = 1   */
+    }
+    .special {
+        color: blue;            /* specificity = 10  */
+    }
+    #final-text {
+        color: red;             /* specificity = 100 */
+    }
+</style>
+</head>
+
+<body>
+    <h1>Student Profile</h1>
+
+    <div class="info">
+        <h2>Personal Details</h2>
+        <p id="student-name">Name: Rahul Sharma</p>
+        <p>Roll No: 101</p>
+        <p class="highlight">Course: B.Tech Computer Science</p>
+        <p>Semester: 3</p>
+    </div>
+
+    <div class="info">
+        <h2>Contact Details</h2>
+        <p>Email: rahul@example.com</p>
+        <p>Phone: 9876543210</p>
+        <a href="https://www.example.com">My Website</a>
+    </div>
+
+    <div class="info">
+        <h3>Update Name</h3>
+        <input type="text" placeholder="Enter name">
+    </div>
+
+    <div class="info">
+        <h3>Specificity Demo</h3>
+        <!-- Element selector only: black -->
+        <p>This is black (element selector).</p>
+
+        <!-- Class beats element: blue -->
+        <p class="special">This is blue (class beats element).</p>
+
+        <!-- ID beats class and element: red -->
+        <p class="special" id="final-text">This is red (ID beats class).</p>
+
+        <!-- Inline style beats everything: green -->
+        <p class="special" id="final-text" style="color: green;">This is green (inline style wins).</p>
+    </div>
+
+    <div class="info">
+        <h3>Inheritance Demo</h3>
+        <!-- span has no style but inherits font and color from body -->
+        <p>This text <span>inside a span</span> inherits font-family and color from body.</p>
+    </div>
+</body>
+</html>

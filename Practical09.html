@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College - Student Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Navigation menu */
+    nav {
+      background: #004c99;
+      position: sticky;
+      top: 0;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 22px;
+    }
+    nav a:hover {
+      background: #0066cc;
+    }
+
+    /* Layout */
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: #003366;
+      margin-top: 0;
+      border-bottom: 2px solid #0066cc;
+      padding-bottom: 5px;
+    }
+
+    /* Cards */
+    .cards {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1;
+      min-width: 200px;
+      background: #eaf2fb;
+      padding: 15px;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background: #003366;
+      color: #fff;
+    }
+
+    /* Form */
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 9px;
+      margin-top: 4px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      font-size: 15px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #0066cc;
+    }
+
+    /* Buttons */
+    button {
+      padding: 10px 22px;
+      margin-top: 15px;
+      margin-right: 8px;
+      border: none;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: #0066cc;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: #004c99;
+    }
+    .btn-secondary {
+      background: #ccc;
+      color: #222;
+    }
+    .btn-secondary:hover {
+      background: #b3b3b3;
+    }
+
+    /* Feedback messages */
+    #message {
+      display: none;
+      margin-top: 15px;
+      padding: 12px;
+      border-radius: 4px;
+    }
+    .success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #28a745;
+    }
+    .error {
+      background: #f8d7da;
+      color: #721c24;
+      border: 1px solid #dc3545;
+    }
+
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>ABC College Student Portal</h1>
+    <p>Welcome, Student!</p>
+  </header>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#notices">Notices</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Home Section -->
+    <section id="home">
+      <h2>Dashboard</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Attendance</h3>
+          <p>85%</p>
+        </div>
+        <div class="card">
+          <h3>CGPA</h3>
+          <p>8.5</p>
+        </div>
+        <div class="card">
+          <h3>Pending Fees</h3>
+          <p>Rs. 0</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+      <h2>Courses</h2>
+      <table>
+        <tr>
+          <th>Course</th>
+          <th>Duration</th>
+          <th>Seats</th>
+        </tr>
+        <tr>
+          <td>B.Tech CSE</td>
+          <td>4 Years</td>
+          <td>120</td>
+        </tr>
+        <tr>
+          <td>B.Tech ECE</td>
+          <td>4 Years</td>
+          <td>60</td>
+        </tr>
+        <tr>
+          <td>BCA</td>
+          <td>3 Years</td>
+          <td>60</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Notices Section -->
+    <section id="notices">
+      <h2>Notices</h2>
+      <ul>
+        <li>Mid-semester exams start from 1st December.</li>
+        <li>Last date for fee payment: 30th November.</li>
+        <li>Project submission: 10th December.</li>
+      </ul>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+      <h2>Student Registration</h2>
+      <form id="regForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="example@gmail.com">
+
+        <label for="course">Course</label>
+        <select id="course">
+          <option value="">-- Select Course --</option>
+          <option>B.Tech CSE</option>
+          <option>B.Tech ECE</option>
+          <option>BCA</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Submit</button>
+        <button type="reset" class="btn-secondary">Reset</button>
+      </form>
+
+      <!-- Feedback message -->
+      <div id="message"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: info@abccollege.edu</p>
+      <p>Phone: +91 12345 67890</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABC College. All rights reserved.</p>
+  </footer>
+
+  <script>
+    var form = document.getElementById("regForm");
+    var msg = document.getElementById("message");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      var name = document.getElementById("name").value;
+      var email = document.getElementById("email").value;
+      var course = document.getElementById("course").value;
+
+      msg.style.display = "block";
+
+      if (name == "" || email == "" || course == "") {
+        msg.className = "error";
+        msg.innerHTML = "Error: Please fill all the fields.";
+      } else {
+        msg.className = "success";
+        msg.innerHTML = "Success: Registration completed for " + name + "!";
+        form.reset();
+      }
+    });
+  </script>
+
+</body>
+</html>

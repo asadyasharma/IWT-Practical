@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College - Student Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #222;
+      background: #fff;
+      margin: 0;
+    }
+
+    /* Skip link: hidden until focused with keyboard */
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+    }
+    .skip-link:focus {
+      left: 0;
+    }
+
+    header, footer {
+      background: #003366;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 10px;
+      background: #e6e6e6;
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+    nav a {
+      color: #003366;
+      font-weight: bold;
+    }
+
+    /* Clear focus outline for keyboard users */
+    a:focus, input:focus, select:focus, textarea:focus, button:focus {
+      outline: 3px solid #ff9900;
+      outline-offset: 2px;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 15px;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background: #003366;
+      color: #fff;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    fieldset {
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #003366;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    .required {
+      color: #b30000;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>ABC College of Engineering</h1>
+    <p>Student Portal</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Our College</h2>
+      <figure>
+        <img src="college.jpg"
+             alt="Front view of ABC College main building with students walking outside">
+        <figcaption>Main building of ABC College</figcaption>
+      </figure>
+      <p>ABC College offers quality education in engineering and technology.</p>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Courses Offered</h2>
+      <table>
+        <caption>List of courses with duration and seats</caption>
+        <thead>
+          <tr>
+            <th scope="col">Course</th>
+            <th scope="col">Duration</th>
+            <th scope="col">Seats</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>4 Years</td>
+            <td>120</td>
+          </tr>
+          <tr>
+            <td>B.Tech ECE</td>
+            <td>4 Years</td>
+            <td>60</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>3 Years</td>
+            <td>60</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" aria-labelledby="register-heading">
+      <h2 id="register-heading">Student Registration Form</h2>
+      <p>Fields marked with <span class="required">*</span> are required.</p>
+
+      <form action="#" method="post">
+
+        <label for="name">Full Name <span class="required">*</span></label>
+        <input type="text" id="name" name="name" required
+               placeholder="Enter your full name" autocomplete="name">
+
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" required
+               placeholder="example@gmail.com" autocomplete="email"
+               aria-describedby="email-help">
+        <small id="email-help">We will send confirmation to this email.</small>
+
+        <label for="course">Select Course</label>
+        <select id="course" name="course">
+          <option value="">-- Choose a course --</option>
+          <option value="cse">B.Tech CSE</option>
+          <option value="ece">B.Tech ECE</option>
+          <option value="bca">BCA</option>
+        </select>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male" style="display:inline;">Male</label>
+
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female" style="display:inline;">Female</label>
+
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other" style="display:inline;">Other</label>
+        </fieldset>
+
+        <label for="message">Additional Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Submit Form</button>
+      </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <address>
+        ABC College, Main Road, Punjab<br>
+        Phone: <a href="tel:+911234567890">+91 12345 67890</a><br>
+        Email: <a href="mailto:info@abccollege.edu">info@abccollege.edu</a>
+      </address>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABC College. All rights reserved.</p>
+  </footer>
+</body>
+</html>
